@@ -1,0 +1,21 @@
+// Cloudflare Workers deploy for the Bindgram UI (static build in dist/ + a small Worker for /api).
+// "name" must match the Worker name in the Cloudflare dashboard.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bindgram",
+  "compatibility_date": "2026-11-01",
+  "main": "worker/index.js",
+  // Backend (bg-backend on Render). The Worker proxies /api/* there so the session cookie stays on
+  // the site's own domain. Set PROXY_SECRET with: npx wrangler secret put PROXY_SECRET
+  "vars": {
+    "API_ORIGIN": "https://bindgram-api.onrender.com"
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // Client-side routes (/books/123, /notes…) get index.html
+    "not_found_handling": "single-page-application",
+    // …but /api/* always goes to the Worker first
+    "run_worker_first": ["/api/*"]
+  }
+}

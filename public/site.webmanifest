@@ -1,0 +1,10 @@
+{
+  "name": "Bindgram",
+  "short_name": "Bindgram",
+  "description": "One book at a time.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf7f0",
+  "theme_color": "#1f5c4a",
+  "icons": [{ "src": "/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

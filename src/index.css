@@ -1,0 +1,100 @@
+@import "./styles/tokens.css";
+@import "./styles/themes.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    color-scheme: light;
+  }
+  html[data-theme="dark"] {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-surface font-sans text-body text-ink antialiased;
+    min-height: 100dvh;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+  code,
+  kbd {
+    @apply font-mono;
+  }
+  /* Focus: a solid 2px ring, offset 2px, on every interactive element */
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--highlight-soft);
+    color: var(--ink);
+  }
+}
+
+@layer components {
+  /* Missoi HMS card: bordered, rounded-xl, light shadow */
+  .card {
+    @apply rounded-xl border border-line bg-surface-raised p-s-4 shadow-card md:p-s-5;
+  }
+  .overline {
+    @apply text-overline uppercase text-ribbon-text;
+  }
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+  /* The bookmark ribbon: a notched tail */
+  .ribbon-shape {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+  }
+}
+
+/* Printing / "Save as PDF" (the notebook): paper, no app chrome, no shadows, sensible breaks */
+@page {
+  margin: 16mm 14mm;
+}
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+  }
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    font-size: 11.5pt;
+  }
+  [data-sonner-toaster] {
+    display: none !important;
+  }
+  .card {
+    box-shadow: none !important;
+  }
+  a[href^="#"] {
+    text-decoration: none;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+  }
+  figure,
+  li {
+    break-inside: avoid;
+  }
+}

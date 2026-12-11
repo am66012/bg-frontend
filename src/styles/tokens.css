@@ -1,0 +1,158 @@
+/* Bindgram Brand Identity — generated from tokens.json */
+:root, [data-theme="light"] {
+  --surface: #fbf7f0; /* Page background: warm paper by day, deep green-black at night. The default ground for everything. */
+  --surface-raised: #ffffff; /* Cards, sheets, the reading-session panel, inputs. */
+  --surface-sunken: #f2ebdf; /* Wells behind groups of cards, the library shelf, code and excerpt blocks. */
+  --ink: #1e2622; /* Primary text and icons on surface, surface-raised, surface-sunken and every -soft tint (12:1 or more in both themes). */
+  --ink-muted: #575f59; /* Secondary text, metadata, captions, missed-day markers. Legible on surface, surface-raised, surface-sunken and spine-soft (5.3:1 or more in both themes). */
+  --line: #ded6c8; /* Decorative hairlines and card dividers only. Never the only boundary of a control. */
+  --border-strong: #8c857a; /* Borders of inputs, secondary buttons and checkbox outlines (3.4:1 or more on surface and surface-raised). */
+  --spine: #1f5c4a; /* Bookcloth green, the core brand colour: primary buttons, the mark, completed sessions, progress fills. */
+  --on-spine: #ffffff; /* Text and icons on a spine fill (7.8:1 light, 8.3:1 dark). Never hard-code white. */
+  --spine-soft: #dcebe3; /* Tint behind spine-coloured badges, selected rows, the 'on track' state. */
+  --spine-text: #1f5c4a; /* Green text and links on surface, surface-raised and spine-soft (6.3:1 or more in both themes). */
+  --ribbon: #c4461f; /* The bookmark ribbon: 'where you left off', the current-position marker, milestone moments. Accent only, a few per screen. */
+  --on-ribbon: #ffffff; /* Text on a ribbon fill (4.9:1 light, 7.8:1 dark). */
+  --ribbon-soft: #f9e0d5; /* Tint behind question notes and milestone banners. */
+  --ribbon-text: #a63a17; /* Ribbon-coloured text on surface and ribbon-soft (5.1:1 or more in both themes). */
+  --highlight: #f2c14e; /* Highlighter yellow: notes, quotes, captured ideas. A fill, never text. */
+  --on-highlight: #1e2622; /* Text on a highlight fill in both themes (8.5:1 or more). */
+  --highlight-soft: #fbefc9; /* Background of quote notes and user-entered excerpts; ink reads on it. */
+  --focus-ring: #1f5c4a; /* Keyboard focus: a solid 2px outline offset 2px, 7.3:1 or more on every surface in both themes. */
+  --danger: #a8281e; /* Destructive actions only (delete a book, delete account), text on surface and surface-raised. Never for missed days or low progress. */
+  --shadow-card: 0 1px 3px rgba(30,38,34,0.08), 0 1px 2px -1px rgba(30,38,34,0.08); /* Raised cards on surface. One level only; separate everything else with space or line. */
+  --shadow-pop: 0 10px 15px -3px rgba(30,38,34,0.12), 0 4px 6px -4px rgba(30,38,34,0.12); /* Dialogs, menus and the quick-capture sheet. */
+}
+[data-theme="dark"] {
+  --surface: #141a17;
+  --surface-raised: #1c2420;
+  --surface-sunken: #0e1310;
+  --ink: #f1ece2;
+  --ink-muted: #a7afa9;
+  --line: #2e3833;
+  --border-strong: #6e7872;
+  --spine: #6cc3a2;
+  --on-spine: #0c1d16;
+  --spine-soft: #1e3a2f;
+  --spine-text: #8ed4b8;
+  --ribbon: #ff8a63;
+  --on-ribbon: #2a0d03;
+  --ribbon-soft: #45241a;
+  --ribbon-text: #ffa585;
+  --highlight: #e9b949;
+  --on-highlight: #1e2622;
+  --highlight-soft: #3b3118;
+  --focus-ring: #8ed4b8;
+  --danger: #ff8f84;
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.4), 0 1px 2px -1px rgba(0,0,0,0.4);
+  --shadow-pop: 0 10px 15px -3px rgba(0,0,0,0.5), 0 4px 6px -4px rgba(0,0,0,0.5);
+}
+:root {
+  --space-1: 4px; /* Icon-to-label gaps, badge padding. */
+  --space-2: 8px; /* Tight stacks, chip gaps. */
+  --space-3: 12px; /* Between related lines inside a card. */
+  --space-4: 16px; /* Button side padding, mobile card padding. */
+  --space-5: 24px; /* Desktop card padding, gaps between cards. */
+  --space-6: 32px; /* Between sections inside a page. */
+  --space-7: 48px; /* Page top margin, between major page bands. */
+  --space-8: 64px; /* Marketing section rhythm. */
+  --radius-sm: 4px; /* Book covers, small chips, inline code. */
+  --radius-md: 6px; /* Buttons, inputs, tabs, menu items. */
+  --radius-lg: 8px; /* Dialogs, sheets, panels and wells. */
+  --radius-xl: 12px; /* Cards, including the daily assignment and note cards. */
+  --radius-pill: 999px; /* Badges, choice chips, day dots, progress bars, toggles. */
+  --font-display: "Manrope", "IBM Plex Sans", "Segoe UI", sans-serif;
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+  --text-display: 300 48px/52px var(--font-display); /* Page titles on desktop, marketing heroes and the book-finished moment. Once per page. */
+  --text-h1: 300 36px/40px var(--font-display); /* Page titles on mobile and the home greeting. */
+  --text-h2: 600 24px/32px var(--font-display); /* Section titles, book titles on detail pages. */
+  --text-h3: 600 18px/26px var(--font-display); /* Book titles on cards, card headings, note titles. */
+  --text-quote: italic 400 16px/26px var(--font-sans); /* Quotes and excerpts the reader entered, final reflections. */
+  --text-body-lg: 400 16px/26px var(--font-sans); /* Notes, learning documents, onboarding questions, and inputs on mobile. */
+  --text-body: 400 14px/22px var(--font-sans); /* Default UI text. */
+  --text-label: 500 14px/20px var(--font-sans); /* Buttons, form labels, tabs. */
+  --text-caption: 400 12px/16px var(--font-sans); /* Metadata, timestamps, page references. */
+  --text-overline: 600 11px/16px var(--font-sans); /* Small uppercase eyebrows above card titles. Write the text in sentence case; CSS uppercases it. */
+  --text-data: 500 13px/20px var(--font-mono); /* Codes, IDs, ISBNs and timers. Use tabular numerals. */
+}
+.display {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 52px;
+  font-weight: 300;
+  letter-spacing: -0.04em;
+}
+.h1 {
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 300;
+  letter-spacing: -0.03em;
+}
+.h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.quote {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0;
+  font-style: italic;
+}
+.body-lg {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.overline {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.data {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
